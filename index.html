@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SLIP Darts</title>
-  <link rel="manifest" href="manifest.json">
   <link rel="stylesheet" href="css/app.css">
 </head>
 <body>
@@ -12,17 +11,32 @@
     <h1>SLIP Darts</h1>
   </header>
 
+  <main>
+    <section id="tab-jouer" class="tab">
+      <h2>Jouer</h2>
+      <p>Choisissez un mode de jeu. Pour l'instant : X01 (501).</p>
+      <button id="start-501">Démarrer une partie 501</button>
+      <div id="game"></div>
+    </section>
+
+    <section id="tab-joueurs" class="tab">
+      <h2>Joueurs</h2>
+      <input id="new-player" placeholder="Nom du joueur">
+      <button id="add-player">Ajouter</button>
+      <ul id="player-list"></ul>
+    </section>
+
+    <section id="tab-stats" class="tab">
+      <h2>Stats</h2>
+      <p id="stats-text">Aucune partie jouée pour le moment.</p>
+    </section>
+  </main>
+
   <nav>
     <button data-tab="jouer">Jouer</button>
     <button data-tab="joueurs">Joueurs</button>
     <button data-tab="stats">Stats</button>
   </nav>
-
-  <main>
-    <section id="tab-jouer" class="tab"></section>
-    <section id="tab-joueurs" class="tab"></section>
-    <section id="tab-stats" class="tab"></section>
-  </main>
 
   <script type="module" src="js/app.js"></script>
 </body>
